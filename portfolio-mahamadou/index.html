@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahamadou Gassama — Développeur Web &amp; Créateur de Solutions Digitales</title>
+  <meta name="description"
+    content="Portfolio professionnel de Mahamadou Gassama, développeur web. Création de sites vitrines, développement d'applications web frontend, refonte, hébergement et maintenance informatique.">
+  <meta name="author" content="Mahamadou Gassama">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0A1628">
+
+  <!-- Open Graph (à compléter avec votre URL finale lors de la mise en ligne) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Mahamadou Gassama — Développeur Web &amp; Créateur de Solutions Digitales">
+  <meta property="og:description"
+    content="Découvrez les compétences, services et projets de Mahamadou Gassama : sites web modernes, applications frontend, responsive design et hébergement web.">
+  <meta property="og:image" content="images/profile.jpg">
+
+  <!-- Recommandation serveur (Apache/Nginx) : ajouter l'en-tête HTTP Content-Security-Policy
+       default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; -->
+
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1628'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23FFFFFF'%3EMG%3C/text%3E%3Ccircle cx='50' cy='46' r='4' fill='%230066FF'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- ==================== EN-TÊTE & NAVIGATION ==================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Accueil — Mahamadou Gassama">
+        <span class="brand-mark" aria-hidden="true">MG<span class="brand-dot">.</span></span>
+        <span class="brand-name">Mahamadou Gassama</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <ul class="nav-list" id="nav-menu">
+          <li><a class="nav-link" href="#accueil">Accueil</a></li>
+          <li><a class="nav-link" href="#a-propos">À propos</a></li>
+          <li><a class="nav-link" href="#competences">Compétences</a></li>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li><a class="nav-link nav-link-cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="Activer le mode sombre"
+          aria-pressed="false" title="Changer de thème (clair / sombre)">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu de navigation"
+          aria-expanded="false" aria-controls="nav-menu">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- ==================== ACCUEIL (HERO) ==================== -->
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <!-- À PERSONNALISER : statut de disponibilité -->
+          <p class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Disponible pour vos projets web
+          </p>
+
+          <h1 class="hero-title" id="hero-title">Mahamadou Gassama</h1>
+          <p class="hero-subtitle">Développeur Web &amp; Créateur de Solutions Digitales</p>
+
+          <p class="hero-description">
+            Je conçois et développe des sites web modernes, rapides, accessibles et adaptés à tous les écrans
+            pour aider les entreprises, indépendants et organisations à renforcer leur présence en ligne.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#portfolio">
+              Découvrir mes projets
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Me contacter</a>
+          </div>
+
+          <ul class="hero-pillars" aria-label="Domaines clés">
+            <li>Interfaces épurées &amp; responsives</li>
+            <li>Performance &amp; bonnes pratiques SEO</li>
+            <li>Code propre &amp; déploiement statique fiable</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-frame">
+            <img src="images/profile.jpg"
+              alt="Illustration professionnelle représentant le développeur web Mahamadou Gassama devant son poste de travail"
+              width="1024" height="1024" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== À PROPOS ==================== -->
+    <section class="section" id="a-propos" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">À propos</span>
+          <h2 class="section-title" id="about-title">Allier rigueur technique et clarté visuelle</h2>
+          <p class="section-lead">
+            Une approche centrée sur l'utilisateur, la fiabilité du code et la pérennité de vos outils numériques.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-card reveal">
+            <h3>Présentation personnelle</h3>
+            <p>
+              Je suis <strong>Mahamadou Gassama</strong>, développeur web passionné par la création d'interfaces
+              soignées et fonctionnelles. Mon objectif est de transformer vos besoins métiers en solutions digitales
+              simples à utiliser, lisibles et valorisantes pour votre activité.
+            </p>
+            <p>
+              J'accorde une importance particulière à l'expérience utilisateur, à l'accessibilité, à la rapidité de
+              chargement ainsi qu'à la propreté de l'architecture HTML, CSS et JavaScript.
+            </p>
+          </article>
+
+          <article class="card about-card reveal">
+            <h3>Parcours informatique</h3>
+            <p>
+              Mon parcours s'articule autour du développement web frontend, de la conception d'interfaces responsives
+              et de l'administration de solutions d'hébergement web.
+            </p>
+            <!-- À PERSONNALISER : remplacez les lignes ci-dessous par vos formations, diplômes ou expériences réelles -->
+            <ul class="editable-list">
+              <li>
+                <strong>Formation &amp; certifications :</strong>
+                <span class="editable-placeholder">[À personnaliser : intitulé de votre formation ou parcours]</span>
+              </li>
+              <li>
+                <strong>Expérience &amp; pratique :</strong>
+                <span class="editable-placeholder">[À personnaliser : projets réalisés, stages ou missions]</span>
+              </li>
+              <li>
+                <strong>Localisation &amp; intervention :</strong>
+                <span class="editable-placeholder">[À personnaliser : ville / travail à distance]</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card about-card about-card-wide reveal">
+            <h3>Passion pour le développement et les nouvelles technologies</h3>
+            <p>
+              Le web évolue constamment : je réalise une veille régulière sur les standards du W3C, l'ergonomie
+              UI/UX, les performances côté client et la sécurité frontend. Chaque projet est pour moi l'occasion
+              de livrer une base saine, maintenable et prête à évoluer avec votre entreprise.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COMPÉTENCES ==================== -->
+    <section class="section section-alt" id="competences" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Compétences</span>
+          <h2 class="section-title" id="skills-title">Savoir-faire technique</h2>
+          <p class="section-lead">
+            Des fondamentaux solides du web moderne pour concevoir, adapter et déployer vos projets en ligne.
+          </p>
+        </div>
+
+        <div class="cards-grid skills-grid">
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>HTML5</h3>
+            <p>Structuration sémantique des pages, hiérarchie claire, balisage SEO et accessibilité numérique (ARIA).
+            </p>
+            <span class="skill-tag">Langage de structure</span>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <path d="M3 9h18"></path>
+                <path d="M9 21V9"></path>
+              </svg>
+            </div>
+            <h3>CSS3</h3>
+            <p>Mise en page moderne avec Flexbox et Grid, variables CSS, thèmes clair/sombre et animations fluides.</p>
+            <span class="skill-tag">Design &amp; UI</span>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3>JavaScript</h3>
+            <p>JavaScript vanilla léger et sécurisé : manipulation propre du DOM, validation de formulaires et
+              interactivité.</p>
+            <span class="skill-tag">Logique frontend</span>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3>PHP</h3>
+            <p>Compétence éventuelle mobilisable sur des projets clients nécessitant un traitement serveur dédié (non
+              utilisé sur ce site vitrine statique).</p>
+            <span class="skill-tag">Compétence optionnelle</span>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Développement frontend</h3>
+            <p>Intégration fidèle de maquettes, optimisation du temps de chargement et compatibilité avec les
+              navigateurs modernes.</p>
+            <span class="skill-tag">Cœur de métier</span>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </div>
+            <h3>Responsive Design</h3>
+            <p>Interfaces pensées pour s'adapter naturellement aux smartphones, tablettes et grands écrans de bureau.
+            </p>
+            <span class="skill-tag">Multi-écrans</span>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                <line x1="6" y1="18" x2="6.01" y2="18"></line>
+              </svg>
+            </div>
+            <h3>Administration et hébergement web</h3>
+            <p>Mise en ligne sur hébergement statique ou serveur Apache/Nginx, gestion DNS, HTTPS et maintenance
+              technique.</p>
+            <span class="skill-tag">Déploiement &amp; exploitation</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Services</span>
+          <h2 class="section-title" id="services-title">Des prestations adaptées à vos objectifs</h2>
+          <p class="section-lead">
+            Un accompagnement de bout en bout, de la conception de l'interface jusqu'à la mise en production.
+          </p>
+        </div>
+
+        <div class="cards-grid services-grid">
+          <article class="card service-card reveal">
+            <span class="service-number" aria-hidden="true">01</span>
+            <h3>Création de sites web</h3>
+            <p>Conception complète de sites web sur mesure, pensés pour refléter votre image professionnelle et
+              faciliter la navigation de vos visiteurs.</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <span class="service-number" aria-hidden="true">02</span>
+            <h3>Création de sites vitrines</h3>
+            <p>Réalisation de sites vitrines rapides et élégants pour présenter votre activité, vos services et
+              convertir vos visiteurs en prospects.</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <span class="service-number" aria-hidden="true">03</span>
+            <h3>Développement d'applications web</h3>
+            <p>Création d'interfaces web interactives et modulaires côté client, offrant une expérience fluide sur
+              ordinateur et mobile.</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <span class="service-number" aria-hidden="true">04</span>
+            <h3>Refonte de sites web</h3>
+            <p>Modernisation d'un site existant : refonte UI/UX, adaptation mobile (responsive), amélioration des
+              performances et du SEO.</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <span class="service-number" aria-hidden="true">05</span>
+            <h3>Installation et configuration d'hébergement web</h3>
+            <p>Configuration de votre hébergement statique ou serveur Apache/Nginx, nom de domaine, redirections et
+              sécurisation HTTPS.</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <span class="service-number" aria-hidden="true">06</span>
+            <h3>Maintenance et assistance informatique</h3>
+            <p>Suivi technique, mises à jour de contenu, correction d'anomalies visuelles ou fonctionnelles et
+              assistance aux utilisateurs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO ==================== -->
+    <section class="section section-alt" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Portfolio</span>
+          <h2 class="section-title" id="portfolio-title">Réalisations &amp; modèles de projets</h2>
+          <p class="section-lead">
+            Explorez des exemples de présentations prêts à être personnalisés avec vos propres réalisations et liens en
+            ligne.
+          </p>
+        </div>
+
+        <div class="portfolio-toolbar reveal">
+          <div class="filter-group" role="group" aria-label="Filtrer les projets par catégorie">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Tous</button>
+            <button type="button" class="filter-btn" data-filter="vitrine" aria-pressed="false">Site vitrine</button>
+            <button type="button" class="filter-btn" data-filter="webapp" aria-pressed="false">Application web</button>
+            <button type="button" class="filter-btn" data-filter="refonte" aria-pressed="false">Refonte &amp;
+              Responsive</button>
+          </div>
+          <p class="portfolio-note">
+            Modèles personnalisables : remplacez ces fiches par vos projets réels dans <code>index.html</code>.
+          </p>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
+          <!-- PROJET 1 (À PERSONNALISER) -->
+          <article class="card project-card reveal" data-category="vitrine"
+            data-project-title="Site vitrine d'entreprise [Modèle à personnaliser]" data-project-category="Site vitrine"
+            data-project-image="images/projects/project-vitrine.jpg"
+            data-project-alt="Maquette d'un site vitrine moderne dans une fenêtre de navigateur"
+            data-project-summary="Architecture vitrine claire conçue pour présenter les services d'une entreprise, valoriser son savoir-faire et faciliter la prise de contact."
+            data-project-tech="HTML5, CSS3, JavaScript vanilla, SEO" data-project-url="">
+            <div class="project-media">
+              <img src="images/projects/project-vitrine.jpg"
+                alt="Maquette d'un site vitrine moderne dans une fenêtre de navigateur" width="1344" height="756"
+                loading="lazy">
+              <span class="project-category-badge">Site vitrine</span>
+            </div>
+            <div class="project-body">
+              <h3>Site vitrine d'entreprise <span class="tag-editable">[À personnaliser]</span></h3>
+              <p>
+                Structure claire et minimaliste pensée pour présenter une activité, mettre en avant les offres clés et
+                guider le visiteur vers le contact.
+              </p>
+              <ul class="tech-list" aria-label="Technologies utilisées">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn">Voir la fiche</button>
+                <!-- À PERSONNALISER : ajoutez l'URL réelle de votre projet et retirez aria-disabled -->
+                <span class="project-link-placeholder">Lien à ajouter après mise en ligne</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJET 2 (À PERSONNALISER) -->
+          <article class="card project-card reveal" data-category="webapp"
+            data-project-title="Interface d'application web [Modèle à personnaliser]"
+            data-project-category="Application web" data-project-image="images/projects/project-webapp.jpg"
+            data-project-alt="Maquette d'une interface de tableau de bord d'application web"
+            data-project-summary="Interface modulaire orientée tableau de bord permettant de visualiser des données, filtrer des éléments et naviguer rapidement côté client."
+            data-project-tech="HTML5, CSS Grid, JavaScript vanilla" data-project-url="">
+            <div class="project-media">
+              <img src="images/projects/project-webapp.jpg"
+                alt="Maquette d'une interface de tableau de bord d'application web" width="1344" height="756"
+                loading="lazy">
+              <span class="project-category-badge">Application web</span>
+            </div>
+            <div class="project-body">
+              <h3>Interface d'application web <span class="tag-editable">[À personnaliser]</span></h3>
+              <p>
+                Tableau de bord frontend ergonomique conçu avec des composants réutilisables, une hiérarchie visuelle
+                nette et des interactions fluides.
+              </p>
+              <ul class="tech-list" aria-label="Technologies utilisées">
+                <li>HTML5</li>
+                <li>CSS Grid</li>
+                <li>JavaScript vanilla</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn">Voir la fiche</button>
+                <span class="project-link-placeholder">Lien à ajouter après mise en ligne</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJET 3 (À PERSONNALISER) -->
+          <article class="card project-card reveal" data-category="refonte"
+            data-project-title="Refonte responsive multi-écrans [Modèle à personnaliser]"
+            data-project-category="Refonte &amp; Responsive" data-project-image="images/projects/project-refonte.jpg"
+            data-project-alt="Maquette responsive affichée sur ordinateur portable et smartphone"
+            data-project-summary="Modernisation complète d'une interface web pour garantir une lecture confortable sur ordinateur, tablette et smartphone ainsi qu'un chargement rapide."
+            data-project-tech="HTML5, CSS3 Responsive, Accessibilité, Optimisation" data-project-url="">
+            <div class="project-media">
+              <img src="images/projects/project-refonte.jpg"
+                alt="Maquette responsive affichée sur ordinateur portable et smartphone" width="1344" height="756"
+                loading="lazy">
+              <span class="project-category-badge">Refonte &amp; Responsive</span>
+            </div>
+            <div class="project-body">
+              <h3>Refonte responsive multi-écrans <span class="tag-editable">[À personnaliser]</span></h3>
+              <p>
+                Adaptation complète d'un site web pour mobile et ordinateur avec amélioration du contraste, de
+                l'accessibilité et du temps d'affichage.
+              </p>
+              <ul class="tech-list" aria-label="Technologies utilisées">
+                <li>Responsive Design</li>
+                <li>CSS3</li>
+                <li>Accessibilité</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn">Voir la fiche</button>
+                <span class="project-link-placeholder">Lien à ajouter après mise en ligne</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="portfolio-empty" id="portfolio-empty" hidden>
+          Aucun projet ne correspond à cette catégorie pour le moment.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title" id="contact-title">Discutons de votre projet</h2>
+          <p class="section-lead">
+            Besoin d'un site vitrine, d'une application Web ou d'une assistance hébergement ? Contactez-moi directement.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Coordonnées directes (À PERSONNALISER) -->
+          <div class="contact-info reveal">
+            <article class="card contact-card">
+              <h3>Coordonnées directes</h3>
+              <p class="contact-intro">
+                Privilégiez le contact direct par e-mail ou WhatsApp pour une réponse rapide.
+                <span class="editable-hint">90956291/77580358</span>
+              </p>
+
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-label">E-mail professionnel</span>
+                  <!-- À PERSONNALISER : remplacez par votre véritable adresse e-mail -->
+                  <a class="contact-value" id="direct-email-link" href="mailto:contact@mahamadou-gassama.example">
+                    mgassama837@gmail.com
+                  </a>
+                </li>
+                <li>
+                  <span class="contact-label">Téléphone</span>
+                  <!-- À PERSONNALISER : remplacez par votre véritable numéro -->
+                  <a class="contact-value" href="tel:+00000000000">+223 90 95 62 91/77 58 03 58</a>
+                </li>
+                <li>
+                  <span class="contact-label">WhatsApp</span>
+                  <!-- À PERSONNALISER : remplacez 00000000000 par votre indicatif pays + numéro sans + ni espaces -->
+                  <a class="btn btn-whatsapp" href="https://wa.me/77580358" target="_blank" rel="noopener noreferrer">
+                    Écrire sur WhatsApp
+                  </a>
+                </li>
+              </ul>
+
+              <div class="social-block">
+                <span class="contact-label">Réseaux professionnels</span>
+                <div class="social-links">
+                  <!-- À PERSONNALISER : ajoutez vos URLs GitHub et LinkedIn -->
+                  <a class="social-link" href="https://github.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Profil GitHub (ouvre dans un nouvel onglet)">
+                    GitHub
+                  </a>
+                  <a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Profil LinkedIn (ouvre dans un nouvel onglet)">
+                    LinkedIn
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <aside class="security-notice" aria-label="Information sur la sécurité du formulaire">
+              <strong>Transparence &amp; sécurité frontend :</strong>
+              Ce site fonctionne intégralement côté navigateur, sans serveur backend ni base de données.
+              La validation effectuée ici vérifie la cohérence de votre saisie, mais la sécurité complète
+              d'un traitement ou d'un envoi automatisé de formulaire nécessite une validation côté serveur
+              (ou un service tiers dédié).
+            </aside>
+          </div>
+
+          <!-- Formulaire avec validation côté navigateur (sans envoi serveur simulé) -->
+          <div class="card contact-form-card reveal">
+            <h3>Préparer un message</h3>
+            <p class="form-subtitle">
+              Vérifiez votre demande ci-dessous : vous pourrez ensuite l'ouvrir dans votre messagerie e-mail ou copier
+              le texte prêt à l'envoi.
+            </p>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-field">
+                <label for="contact-name">Nom complet <span aria-hidden="true">*</span></label>
+                <input type="text" id="contact-name" name="name" autocomplete="name" minlength="2" maxlength="80"
+                  placeholder="Ex. Aminata Diallo" required>
+                <p class="field-error" id="error-name" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Adresse e-mail <span aria-hidden="true">*</span></label>
+                <input type="email" id="contact-email" name="email" autocomplete="email" maxlength="120"
+                  placeholder="nom@entreprise.com" required>
+                <p class="field-error" id="error-email" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-service">Prestation souhaitée <span aria-hidden="true">*</span></label>
+                <select id="contact-service" name="service" required>
+                  <option value="">Sélectionnez un service</option>
+                  <option value="Création de site web">Création de site web</option>
+                  <option value="Création de site vitrine">Création de site vitrine</option>
+                  <option value="Développement d'application web">Développement d'application web</option>
+                  <option value="Refonte de site web">Refonte de site web</option>
+                  <option value="Installation et configuration d'hébergement web">Installation et configuration
+                    d'hébergement web</option>
+                  <option value="Maintenance et assistance informatique">Maintenance et assistance informatique</option>
+                </select>
+                <p class="field-error" id="error-service" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <div class="label-row">
+                  <label for="contact-message">Description du besoin <span aria-hidden="true">*</span></label>
+                  <span class="char-counter" id="message-counter" aria-live="polite">0 / 1500</span>
+                </div>
+                <textarea id="contact-message" name="message" rows="5" minlength="15" maxlength="1500"
+                  placeholder="Décrivez brièvement votre projet, vos objectifs et vos délais souhaités..."
+                  required></textarea>
+                <p class="field-error" id="error-message" aria-live="polite"></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Valider le message côté navigateur
+              </button>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden>
+                <p class="form-status-text" id="form-status-text"></p>
+                <div class="form-status-actions" id="form-status-actions" hidden>
+                  <a class="btn btn-primary btn-sm" id="mailto-generated-link"
+                    href="mailto:contact@mahamadou-gassama.example">
+                    Ouvrir dans ma messagerie
+                  </a>
+                  <button type="button" class="btn btn-secondary btn-sm" id="copy-message-btn">
+                    Copier le message
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== PIED DE PAGE ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">MG<span class="brand-dot">.</span></span>
+        <div>
+          <p class="footer-name">Mahamadou Gassama</p>
+          <p class="footer-role">Développeur Web &amp; Créateur de Solutions Digitales</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Liens rapides">
+        <a href="#accueil">Accueil</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer-meta">
+        &copy; <span id="current-year">2026</span> Mahamadou Gassama — Site statique HTML5, CSS3 &amp; JavaScript
+        vanilla.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Revenir en haut de la page"
+    title="Revenir en haut" hidden>
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Modale de détail de projet (peuplée en toute sécurité via textContent) -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Fermer la fiche projet">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img id="modal-image" src="images/projects/project-vitrine.jpg" alt="" width="1344" height="756">
+      </div>
+
+      <div class="modal-body">
+        <span class="section-eyebrow" id="modal-category"></span>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-summary" id="modal-summary"></p>
+        <div class="modal-tech-block">
+          <span class="modal-tech-label">Technologies utilisées :</span>
+          <ul class="tech-list" id="modal-tech-list"></ul>
+        </div>
+        <div class="modal-actions">
+          <a class="btn btn-primary" id="modal-link" href="#contact" target="_blank" rel="noopener noreferrer" hidden>
+            Visiter le projet
+          </a>
+          <span class="project-link-placeholder" id="modal-no-link" hidden>
+            Ce projet est un modèle de présentation modifiable ; aucun lien externe n'est encore configuré.
+          </span>
+          <a class="btn btn-secondary" href="#contact" id="modal-contact-cta">Demander un projet similaire</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
